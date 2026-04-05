@@ -1,22 +1,22 @@
-# PRODIGY_DS_03 - Decision Tree Classifier
+# PRODIGY_DS_04 - Sentiment Analysis
 
 ## Objective
-Build a decision tree model to predict customer purchase behavior.
+Analyze sentiment patterns in social media data.
 
 ## Dataset
-Bank Marketing Dataset
+Twitter Training Dataset
 
 ## Tools Used
 - Python
 - Pandas
-- Scikit-learn
+- TextBlob
+- Matplotlib
 
 ## Steps
-- Data preprocessing
-- Label encoding
-- Train-test split
-- Model training using Decision Tree
-- Accuracy evaluation
+- Loaded dataset
+- Applied sentiment analysis
+- Classified as Positive, Negative, Neutral
+- Visualized results
 
-## Result
-Achieved good prediction accuracy using Decision Tree model.
+## Conclusion
+The dataset shows distribution of sentiments across social media text.
