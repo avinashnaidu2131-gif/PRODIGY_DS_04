@@ -1,22 +1,22 @@
-# PRODIGY_DS_02 - Data Cleaning and EDA
+# PRODIGY_DS_03 - Decision Tree Classifier
 
 ## Objective
-Perform data cleaning and exploratory data analysis on Titanic dataset.
+Build a decision tree model to predict customer purchase behavior.
 
 ## Dataset
-Titanic Dataset (train.csv)
+Bank Marketing Dataset
 
 ## Tools Used
 - Python
 - Pandas
-- Matplotlib
+- Scikit-learn
 
-## Steps Performed
-- Handled missing values (Age, Embarked)
-- Dropped unnecessary column (Cabin)
-- Performed data visualization
+## Steps
+- Data preprocessing
+- Label encoding
+- Train-test split
+- Model training using Decision Tree
+- Accuracy evaluation
 
-## Insights
-- Females have higher survival rate
-- First class passengers survived more
-- Age distribution varies across passengers
+## Result
+Achieved good prediction accuracy using Decision Tree model.
